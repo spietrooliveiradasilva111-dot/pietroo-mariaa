@@ -1,0 +1,121 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>M & P</title>
+<style>
+body{
+    margin:0;
+    font-family: 'Arial', sans-serif;
+    background: linear-gradient(135deg, #ff7a18, #ffb347);
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    min-height:100vh;
+}
+
+.login, .conteudo{
+    background:white;
+    padding:30px;
+    border-radius:16px;
+    max-width:420px;
+    width:90%;
+    text-align:center;
+    box-shadow:0 10px 30px rgba(0,0,0,0.2);
+}
+
+h1{
+    margin-top:0;
+}
+
+input{
+    width:100%;
+    padding:12px;
+    margin-top:10px;
+    border-radius:10px;
+    border:1px solid #ccc;
+}
+
+button{
+    margin-top:15px;
+    padding:12px;
+    width:100%;
+    border:none;
+    border-radius:25px;
+    background:#ff7a18;
+    color:white;
+    font-size:16px;
+    cursor:pointer;
+}
+
+button:hover{
+    opacity:0.9;
+}
+
+img{
+    width:100%;
+    border-radius:14px;
+    margin-bottom:15px;
+}
+
+p{
+    line-height:1.6;
+}
+
+.hidden{
+    display:none;
+}
+
+.frase{
+    margin-top:15px;
+    font-style:italic;
+}
+</style>
+</head>
+<body>
+
+<div class="login" id="login">
+    <h1>Privado 😏</h1>
+    <p>Você é perfeita e tudo, mas antes: Digite a senha para entrar (não pense que vai entrar fácil).</p>
+    <input type="password" id="senha" placeholder="Senha secreta">
+    <button onclick="entrar()">Entrar</button>
+</div>
+
+<div class="conteudo hidden" id="conteudo">
+    <h1>Meu amor</h1>
+    <img src="https://i.postimg.cc/D0t5K4hR/IMG-20250510-005329-211.webp" alt="Nossa foto">
+
+    <p>
+    Esse site não é sobre código, nem sobre internet. É sobre nós. Sobre tudo que construímos, erramos, aprendemos e continuamos escolhendo todos os dias. Eu sei que não sou perfeito, mas cada palavra aqui é verdadeira.
+    </p>
+
+    <p>
+    Se em algum momento eu falhei, peço perdão de coração. Não por obrigação, mas porque você importa, porque o que a gente tem é real demais pra ser tratado com descuido.
+    </p>
+
+    <p>
+    Eu te amo no detalhe, no riso, no silêncio, nos dias bons e nos dias difíceis. Amo o jeito que você me acalma e também o jeito que me faz querer ser melhor.
+    </p>
+
+    <p class="frase">
+    Se esse site tiver dado certo, é só pra te lembrar: eu escolho você, Maria Eduarda! Sempre.
+    </p>
+
+    <button onclick="alert('Você é minha. Sempre será.')">🤍</button>
+</div>
+
+<script>
+function entrar(){
+    const senha = document.getElementById('senha').value;
+    if(senha === '25122024'){ // vocês podem mudar a senha aqui
+        document.getElementById('login').classList.add('hidden');
+        document.getElementById('conteudo').classList.remove('hidden');
+    } else {
+        alert('Senha incorreta');
+    }
+}
+</script>
+
+</body>
+</html>
